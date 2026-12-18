@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arjun Singh · Software Engineer</title>
+  <meta name="description" content="Arjun Singh: software engineer. SDE intern at InboxKit, FOSSEE (IIT Bombay) intern building the eSim Simulation Doctor. B.Tech CSE at VIT Bhopal.">
+  <meta name="theme-color" content="#07090a">
+  <meta property="og:title" content="Arjun Singh · Software Engineer">
+  <meta property="og:description" content="I build software that catches what others miss.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arjunsingh-glitch.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <script>document.documentElement.classList.add("js");document.body.classList.add("is-intro");setTimeout(function(){document.body.classList.remove("is-intro");var i=document.getElementById("intro");if(i)i.remove();},8000);</script>
+  <noscript><style>.reveal{opacity:1;transform:none}.intro{display:none}</style></noscript>
+  <canvas id="field" aria-hidden="true"></canvas>
+
+  <div class="intro" id="intro">
+    <div class="intro__hud" aria-hidden="true">
+      <span id="intro-cmd">$ ngspice arjun.cir</span>
+      <span id="intro-status"></span>
+    </div>
+    <button class="intro__skip" id="intro-skip" type="button" aria-label="Skip intro">skip &rarr;</button>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top" aria-label="Arjun Singh, back to top">as<span>_</span></a>
+    <nav aria-label="Sections">
+      <a href="#now">Now</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav__cta" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-name">
+      <p class="eyebrow mono"><span class="dot"></span> simulation completed successfully</p>
+      <h1 id="hero-name" tabindex="-1">Arjun Singh</h1>
+      <p class="hero__role">Software engineer. I build things that <em>catch what others miss</em>.</p>
+      <p class="hero__lede">
+        SDE intern at <strong>InboxKit</strong>, shipping backend and product work for an email infrastructure platform.
+        Semester-long intern at <strong>FOSSEE, IIT Bombay</strong>, where I built the eSim Simulation Doctor.
+        B.Tech CSE (Cloud Computing &amp; Automation) at VIT Bhopal.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="#work">See the work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      <ul class="socials" aria-label="Profiles">
+        <li><a href="https://github.com/arjunsingh-glitch" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/arjuncse/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:arjunonline17@gmail.com">Email</a></li>
+      </ul>
+      <a class="scroll-cue mono" href="#now" aria-label="Scroll to content">scroll</a>
+    </section>
+
+    <section id="now" class="section" aria-labelledby="now-title">
+      <h2 id="now-title" class="section__title"><span class="mono">01</span> Right now</h2>
+      <div class="now-grid">
+        <article class="card reveal">
+          <p class="card__meta mono">Nov 2026 – present · remote</p>
+          <h3>SDE Intern · InboxKit</h3>
+          <p>Shipping production code across an Express/MongoDB API, a Next.js dashboard and marketing site, a Payload CMS and background workers.</p>
+        </article>
+        <article class="card reveal">
+          <p class="card__meta mono">Sep 2026 – present · remote</p>
+          <h3>Semester-Long Intern · FOSSEE, IIT Bombay</h3>
+          <p>Working on the AI Assistant for eSim, FOSSEE's open-source circuit design and simulation tool. My part: the Simulation Doctor.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="section" aria-labelledby="work-title">
+      <h2 id="work-title" class="section__title"><span class="mono">02</span> Selected work</h2>
+
+      <article class="feature reveal">
+        <div class="feature__copy">
+          <p class="card__meta mono">open source · python · ngspice · local LLM</p>
+          <h3>eSim Simulation Doctor</h3>
+          <p class="feature__hook">eSim says <span class="mono ok">“Simulation Completed Successfully”</span> even when the circuit is wrong.</p>
+          <p>A clipped amplifier, a resistor typed <code>1M</code> (one milliohm in SPICE) instead of <code>1MEG</code>, a node with no path to ground: the run finishes, the plot opens, and nobody says anything. I read all 571 pull requests in FOSSEE/eSim and nobody checked runs that succeed but are wrong.</p>
+          <p>The Simulation Doctor checks every run, including successful ones. It runs 25 checks on the netlist, the waveforms and ngspice's own messages. When it finds a problem, eSim's AI Assistant opens with the measured facts and explains them in plain words. Fixes are written to a copy, never the original.</p>
+          <div class="feature__links">
+            <a href="https://github.com/arjunsingh-glitch/esim-simulation-doctor" target="_blank" rel="noopener">Repository &rarr;</a>
+            <a href="https://github.com/FOSSEE/eSim/pull/665" target="_blank" rel="noopener">PR #665 on FOSSEE/eSim &rarr;</a>
+          </div>
+        </div>
+        <dl class="stats">
+          <div><dt>checks</dt><dd data-count="25">25</dd></div>
+          <div><dt>broken demos caught</dt><dd>7/7</dd></div>
+          <div><dt>false alarms on eSim's 57 examples</dt><dd data-count="0">0</dd></div>
+          <div><dt>tests written</dt><dd data-count="134">134</dd></div>
+        </dl>
+        <svg class="scope" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+          <path class="scope__grid" d="M0 60H400M100 0V120M200 0V120M300 0V120"/>
+          <path class="scope__wave" d="M0 60 C25 10,50 10,60 22 L90 22 C100 10,110 110,140 98 L160 98 C175 110,190 10,200 22 L230 22 C240 10,250 110,280 98 L300 98 C315 110,330 10,340 22 L370 22 C380 10,395 60,400 60"/>
+        </svg>
+      </article>
+
+      <div class="projects">
+        <article class="card reveal">
+          <p class="card__meta mono">python · flask · scikit-learn</p>
+          <h3>NewsGuard</h3>
+          <p>A news reader that flags likely fake stories. A scikit-learn classifier is served by a Flask REST API and returns a confidence score for each article. Live articles come from the NewsData.io API.</p>
+          <a href="https://github.com/arjunsingh-glitch/NewsGuard" target="_blank" rel="noopener">Repository &rarr;</a>
+        </article>
+        <article class="card reveal">
+          <p class="card__meta mono">python · cli · linux</p>
+          <h3>eSim Tool Manager</h3>
+          <p>A CLI that checks, installs and verifies the external tools eSim depends on (ngspice, KiCad) on Ubuntu/Debian. It asks before every <code>sudo</code> command.</p>
+          <a href="https://github.com/arjunsingh-glitch/esim-tool-manager" target="_blank" rel="noopener">Repository &rarr;</a>
+        </article>
+        <article class="card reveal">
+          <p class="card__meta mono">vanilla js · canvas</p>
+          <h3>This site</h3>
+          <p>No framework, no build step. The intro is a small particle engine on a 2D canvas: an oscilloscope trace clips, breaks apart, spells a name, and becomes the background.</p>
+          <a href="https://github.com/arjunsingh-glitch/arjunsingh-glitch.github.io" target="_blank" rel="noopener">Source &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="exp-title">
+      <h2 id="exp-title" class="section__title"><span class="mono">03</span> Experience</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <p class="card__meta mono">Nov 2026 – present</p>
+          <h3>SDE Intern · InboxKit <span class="muted">· remote</span></h3>
+          <ul>
+            <li>Built first-visit signup attribution end to end: tracking on the Next.js marketing site, capture in the dashboard, storage in the Express/MongoDB API and reporting columns in the signup sheet.</li>
+            <li>Hardened a Node.js warmup-subscription worker: hard deadlines on third-party API calls, strict validation of environment config, safe shutdown during renewals, and flags for rows that keep failing.</li>
+            <li>Added server and client validation for sequencer consent links, with one shared rule so the API and the dashboard never disagree.</li>
+            <li>Rebuilt the careers page on a Payload CMS jobs collection, and moved dofollow-link management into the CMS for editors.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <p class="card__meta mono">Sep 2026 – present</p>
+          <h3>Semester-Long Intern · FOSSEE, IIT Bombay <span class="muted">· remote</span></h3>
+          <ul>
+            <li>Designed and built the eSim Simulation Doctor (PR #665): 25 checks that catch simulations that finish but give wrong results, explained by a local LLM grounded in measured facts.</li>
+            <li>Found model parameters that ngspice silently ignores in 7 of eSim's own example projects, during a validation run over all 57 examples.</li>
+            <li>Wrote 111 tests in the standalone tool and 23 in eSim, with no new dependencies and fully offline.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <p class="card__meta mono">2024 – 2028</p>
+          <h3>B.Tech CSE (Cloud Computing &amp; Automation) · VIT Bhopal</h3>
+          <ul><li>CGPA 8.07</li></ul>
+        </li>
+      </ol>
+    </section>
+
+    <section id="stack" class="section" aria-labelledby="stack-title">
+      <h2 id="stack-title" class="section__title"><span class="mono">04</span> What I work with</h2>
+      <div class="stack reveal">
+        <div><h3 class="mono">languages</h3><p>JavaScript · Python · Java · C/C++ · Bash</p></div>
+        <div><h3 class="mono">backend</h3><p>Node.js · Express · MongoDB/Mongoose · Redis · BullMQ · Flask · REST APIs</p></div>
+        <div><h3 class="mono">frontend</h3><p>React · Next.js · Tailwind CSS · HTML/CSS · Canvas</p></div>
+        <div><h3 class="mono">tools</h3><p>Git · GitHub · Linux · Payload CMS · ngspice · Ollama · scikit-learn</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="section__title"><span class="mono">05</span> Say hello</h2>
+      <p class="contact__big">Open to internships and interesting problems.</p>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="mailto:arjunonline17@gmail.com">arjunonline17@gmail.com</a>
+        <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Download resume</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© 2026 Arjun Singh</span>
+    <span>no framework · no build step</span>
+  </footer>
+
+  <script src="assets/intro.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
