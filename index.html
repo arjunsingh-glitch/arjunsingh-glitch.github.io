@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=3">
+  <link rel="stylesheet" href="assets/styles.css?v=4">
 </head>
 <body>
   <script>document.documentElement.classList.add("js");document.body.classList.add("is-intro");setTimeout(function(){document.body.classList.remove("is-intro");var i=document.getElementById("intro");if(i)i.remove();},8000);</script>
@@ -48,7 +48,7 @@
       <p class="hero__role">Software engineer. I build things that <em>catch what others miss</em>.</p>
       <p class="hero__lede">
         SDE intern at <strong>InboxKit</strong>, shipping backend and product work for an email infrastructure platform.
-        Semester-long intern at <strong>FOSSEE, IIT Bombay</strong>, where I built the eSim Simulation Doctor.
+        Semester-long intern at <strong>FOSSEE, IIT Bombay</strong>, where I'm building the eSim Simulation Doctor.
         B.Tech CSE (Cloud Computing &amp; Automation) at VIT Bhopal.
       </p>
       <div class="hero__actions">
@@ -74,7 +74,7 @@
         <article class="card reveal">
           <p class="card__meta mono">Sep 2026 – present · remote</p>
           <h3>Semester-Long Intern · FOSSEE, IIT Bombay</h3>
-          <p>Working on the AI Assistant for eSim, FOSSEE's open-source circuit design and simulation tool. My part: the Simulation Doctor.</p>
+          <p>Working on the AI Assistant for eSim, FOSSEE's open-source circuit design and simulation tool. I'm building the Simulation Doctor.</p>
         </article>
       </div>
     </section>
@@ -84,25 +84,25 @@
 
       <article class="feature reveal">
         <div class="feature__copy">
-          <p class="card__meta mono">open source · python · ngspice · local LLM</p>
-          <h3>eSim Simulation Doctor</h3>
-          <p class="feature__hook">eSim says <span class="mono ok">“Simulation Completed Successfully”</span> even when the circuit is wrong.</p>
-          <p>A clipped amplifier, a resistor typed <code>1M</code> (one milliohm in SPICE) instead of <code>1MEG</code>, a node with no path to ground: the run finishes, the plot opens, and nobody says anything. I read all 571 pull requests in FOSSEE/eSim and nobody checked runs that succeed but are wrong.</p>
-          <p>The Simulation Doctor checks every run, including successful ones. It runs 25 checks on the netlist, the waveforms and ngspice's own messages. When it finds a problem, eSim's AI Assistant opens with the measured facts and explains them in plain words. Fixes are written to a copy, never the original.</p>
+          <p class="card__meta mono">live · free · go · github actions · github pages</p>
+          <h3>Freshroles</h3>
+          <p class="feature__hook">Every tech job, straight from the company's own careers page.</p>
+          <p>Job boards are full of reposts and expired listings, and most hide what people filter on first: pay and visa sponsorship. Freshroles reads the Greenhouse, Lever and Ashby boards of hundreds of tech companies every day. It pulls the salary range, visa sponsorship, remote, level and role out of each posting, and puts everything in one instant search.</p>
+          <p>A Go crawler builds one compact dataset that the browser filters locally, and GitHub Actions rebuilds and redeploys it daily. No server, no database, no hosting bill.</p>
           <div class="feature__links">
-            <a href="https://github.com/arjunsingh-glitch/esim-simulation-doctor" target="_blank" rel="noopener">Repository &rarr;</a>
-            <a href="https://github.com/FOSSEE/eSim/pull/665" target="_blank" rel="noopener">PR #665 on FOSSEE/eSim &rarr;</a>
+            <a href="https://arjunsingh-glitch.github.io/freshroles/" target="_blank" rel="noopener">Search jobs &rarr;</a>
+            <a href="https://github.com/arjunsingh-glitch/freshroles" target="_blank" rel="noopener">Repository &rarr;</a>
           </div>
         </div>
         <dl class="stats">
-          <div><dt>checks</dt><dd data-count="25">25</dd></div>
-          <div><dt>broken demos caught</dt><dd>7/7</dd></div>
-          <div><dt>false alarms on eSim's 57 examples</dt><dd data-count="0">0</dd></div>
-          <div><dt>tests written</dt><dd data-count="134">134</dd></div>
+          <div><dt>open roles, updated daily</dt><dd data-count="33383">33383</dd></div>
+          <div><dt>companies tracked</dt><dd data-count="377">377</dd></div>
+          <div><dt>of roles show a salary</dt><dd>56%</dd></div>
+          <div><dt>monthly hosting cost</dt><dd>$0</dd></div>
         </dl>
         <svg class="scope" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
           <path class="scope__grid" d="M0 60H400M100 0V120M200 0V120M300 0V120"/>
-          <path class="scope__wave" d="M0 60 C25 10,50 10,60 22 L90 22 C100 10,110 110,140 98 L160 98 C175 110,190 10,200 22 L230 22 C240 10,250 110,280 98 L300 98 C315 110,330 10,340 22 L370 22 C380 10,395 60,400 60"/>
+          <path class="scope__wave" d="M0 100 L40 96 L80 98 L120 84 L160 88 L200 70 L240 74 L280 52 L320 58 L360 30 L400 20"/>
         </svg>
       </article>
 
@@ -112,7 +112,7 @@
           <h3>Stackwatch</h3>
           <p class="feature__hook">Know which accounts are ready to buy, from the jobs they post.</p>
           <p>When a company posts <em>"Founding Account Executive"</em>, it is about to buy a CRM. When a job post asks for Snowflake and dbt, its data stack just changed. Stackwatch watches the public job boards (Greenhouse, Lever, Ashby) of the companies a sales team targets. It turns new postings into signals in Slack: new tools, key hires, teams that suddenly grow.</p>
-          <p>It ships as one static Go binary with an embedded dashboard, SQLite, a REST API and CSV export. CI builds the Docker image and deploys it to a Kubernetes (kind) cluster on every push.</p>
+          <p>It ships as one static Go binary with an embedded dashboard, SQLite, a REST API and CSV export, plus a multi-stage Docker image and Kubernetes manifests.</p>
           <div class="feature__links">
             <a href="https://github.com/arjunsingh-glitch/stackwatch" target="_blank" rel="noopener">Repository &rarr;</a>
           </div>
@@ -125,20 +125,6 @@
         </dl>
       </article>
 
-      <div class="projects">
-        <article class="card reveal">
-          <p class="card__meta mono">python · flask · scikit-learn</p>
-          <h3>NewsGuard</h3>
-          <p>A news reader that flags likely fake stories. A scikit-learn classifier is served by a Flask REST API and returns a confidence score for each article. Live articles come from the NewsData.io API.</p>
-          <a href="https://github.com/arjunsingh-glitch/NewsGuard" target="_blank" rel="noopener">Repository &rarr;</a>
-        </article>
-        <article class="card reveal">
-          <p class="card__meta mono">python · cli · linux</p>
-          <h3>eSim Tool Manager</h3>
-          <p>A CLI that checks, installs and verifies the external tools eSim depends on (ngspice, KiCad) on Ubuntu/Debian. It asks before every <code>sudo</code> command.</p>
-          <a href="https://github.com/arjunsingh-glitch/esim-tool-manager" target="_blank" rel="noopener">Repository &rarr;</a>
-        </article>
-      </div>
     </section>
 
     <section id="experience" class="section" aria-labelledby="exp-title">
@@ -158,9 +144,9 @@
           <p class="card__meta mono">Sep 2026 – present</p>
           <h3>Semester-Long Intern · FOSSEE, IIT Bombay <span class="muted">· remote</span></h3>
           <ul>
-            <li>Designed and built the eSim Simulation Doctor (PR #665): 25 checks that catch simulations that finish but give wrong results, explained by a local LLM grounded in measured facts.</li>
-            <li>Found model parameters that ngspice silently ignores in 7 of eSim's own example projects, during a validation run over all 57 examples.</li>
-            <li>Wrote 111 tests in the standalone tool and 23 in eSim, with no new dependencies and fully offline.</li>
+            <li>Building the Simulation Doctor for eSim's AI Assistant (<a href="https://github.com/FOSSEE/eSim/pull/665" target="_blank" rel="noopener">PR #665</a>, in review). It flags simulations that finish without errors but give wrong results, like a clipped amplifier or <code>1M</code> typed for <code>1MEG</code>.</li>
+            <li>It checks the netlist, the waveforms and the ngspice log, then a local LLM explains the measured findings in plain language.</li>
+            <li>Ran it on all 57 example projects bundled with eSim and found 7 that use model parameters ngspice silently ignores. Covered by 134 tests.</li>
           </ul>
         </li>
         <li class="reveal">
@@ -196,7 +182,7 @@
     <span>no framework · no build step</span>
   </footer>
 
-  <script src="assets/intro.js?v=3"></script>
-  <script src="assets/main.js?v=3"></script>
+  <script src="assets/intro.js?v=4"></script>
+  <script src="assets/main.js?v=4"></script>
 </body>
 </html>
