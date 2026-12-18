@@ -209,3 +209,7 @@ main { position: relative; z-index: 1; }
 }
 
 #hero-name:focus { outline: none; }
+
+.feature--alt { margin-top: 18px; background: linear-gradient(160deg, rgba(124, 156, 255, .09), rgba(13, 17, 18, .85) 45%); border-color: #252b3a; }
+.feature--alt .stats dd { color: #9db2ff; }
+.feature--alt .feature__links a { color: #9db2ff; }
