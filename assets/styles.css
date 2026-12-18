@@ -199,7 +199,32 @@ main { position: relative; z-index: 1; }
   .nav nav a { font-size: 14px; white-space: nowrap; }
   .nav { gap: 14px; }
   .nav__logo { display: none; }
-  .feature { grid-template-columns: 1fr; }
+  .feature { grid-template-columns: 1fr; gap: 28px; }
+}
+@media (max-width: 600px) {
+  /* phones: four short links that fit, instead of a row that scrolls sideways */
+  .nav { padding: 12px 16px; gap: 10px; }
+  .nav nav { gap: 14px; overflow: visible; }
+  .nav nav a { font-size: 13.5px; }
+  .nav nav a[href="#now"], .nav nav a[href="#stack"] { display: none; }
+  .nav__cta { padding: 6px 12px; font-size: 13px; }
+  .hero { padding: 96px 18px 48px; }
+  .hero h1 { font-size: clamp(44px, 13vw, 64px); }
+  .scroll-cue { display: none; }
+  .section { padding-top: 72px; }
+  .section__title { margin-bottom: 24px; }
+  .feature { padding: 22px 18px; border-radius: 16px; }
+  .feature__hook { font-size: 17px; }
+  .stats { gap: 10px; }
+  .stats div { padding: 14px; }
+  .stats dd { font-size: 30px; }
+  .card { padding: 20px; }
+  .now-grid, .projects { grid-template-columns: 1fr; }
+  .timeline { padding-left: 20px; }
+  .timeline > li::before { left: -26px; }
+  .contact { padding-bottom: 72px; }
+  .hero__actions .btn { flex: 1 1 auto; text-align: center; }
+  .contact .hero__actions .btn--solid { word-break: break-all; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

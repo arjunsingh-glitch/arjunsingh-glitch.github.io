@@ -11,7 +11,7 @@
           io.unobserve(e.target);
         }
       });
-    }, { threshold: 0.15 });
+    }, { threshold: 0, rootMargin: "0px 0px -8% 0px" }); // tall cards on phones must not wait for 15% of themselves
     items.forEach(function (el) { io.observe(el); });
 
     // highlight the nav link of the section on screen
