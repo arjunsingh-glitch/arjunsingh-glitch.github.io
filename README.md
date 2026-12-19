@@ -1,6 +1,6 @@
-# arjunsingh-glitch.github.io
+# arjunsinghdev.github.io
 
-My personal site: **[arjunsingh-glitch.github.io](https://arjunsingh-glitch.github.io)**
+My personal site: **[arjunsinghdev.github.io](https://arjunsinghdev.github.io)**
 
 Plain HTML, CSS and JavaScript. No framework, no build step, no dependencies.
 
@@ -9,7 +9,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step, no dependencies.
 The opening animation is a small particle engine on a 2D canvas (`assets/intro.js`):
 
 1. An oscilloscope trace sweeps across the screen.
-2. The signal is overdriven and **clips**: flat tops, like an amplifier driven too hard. It is a nod to the [eSim Simulation Doctor](https://github.com/arjunsingh-glitch/esim-simulation-doctor), which detects exactly that.
+2. The signal is overdriven and **clips**: flat tops, like an amplifier driven too hard. It is a nod to the [eSim Simulation Doctor](https://github.com/arjunsinghdev/esim-simulation-doctor), which detects exactly that.
 3. The trace breaks into particles, which fly to points sampled from the rendered name.
 4. The name bursts, and the particles become the drifting background, which moves away from the pointer.
 
